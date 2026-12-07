@@ -1619,7 +1619,7 @@ table.escala tbody td.escala-empty-cell { padding: 0; border-bottom: none; text-
           <div class="toolbar-title-group">
             <div class="toolbar-title-line">
               <div class="toolbar-title">Escala Mensal</div>
-              <span class="period-badge" id="period-badge">NOVEMBRO 2026</span>
+              <span class="period-badge" id="period-badge">DEZEMBRO 2026</span>
             </div>
             <div class="toolbar-subtitle">Monte, organize e exporte a escala do mês</div>
           </div>
@@ -1854,13 +1854,11 @@ var ADMIN_PASS = 'alan123';
 /* key  → ISO 8601 (único identificador interno, enviado à API e ao localStorage)
    label → string de exibição PT-BR (interface visual, cabeçalhos, painel) */
 var DEFAULT_GROUP_DATES = [
-  { key: '2026-11-04', label: '04/nov', full: '04 de novembro', day: 'Quarta',   hora: '18h às 19h30' },
-  { key: '2026-11-07', label: '07/nov', full: '07 de novembro', day: 'Sábado',   hora: '10h às 11h30' },
-  { key: '2026-11-14', label: '14/nov', full: '14 de novembro', day: 'Sábado',   hora: '09h30 às 11h' },
-  { key: '2026-11-18', label: '18/nov', full: '18 de novembro', day: 'Quarta',   hora: '18h às 19h30' },
-  { key: '2026-11-22', label: '22/nov', full: '22 de novembro', day: 'Domingo',  hora: '17h às 18h30' },
+  { key: '2026-12-09', label: '09/dez', full: '09 de dezembro', day: 'Quarta',   hora: '18h às 19h30' },
+  { key: '2026-12-12', label: '12/dez', full: '12 de dezembro', day: 'Sábado',   hora: '10h às 11h30' },
+  { key: '2026-12-16', label: '16/dez', full: '16 de dezembro', day: 'Quarta',   hora: '18h às 19h30' },
 ];
-var ACTIVE_PERIOD = '2026-11';
+var ACTIVE_PERIOD = '2026-12';
 var MONTH_ABBR = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
 var MONTHS_PT = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 var WEEKDAYS_PT = ['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
@@ -2101,9 +2099,9 @@ var ROLE_VOLUNTEER = 'Voluntário';
 var ROLE_LEADER = 'Líder';
 
 /* ── PERSISTÊNCIA LOCAL (cache / fallback) ── */
-var STORAGE_KEY     = 'escala_evangelismo_novembro2026_v3'; // v3 = só datas do período ativo
-var SESSION_KEY     = 'escala_session_novembro2026';
-var SHEET_CACHE_KEY = 'escala_sheet_cache_novembro2026';
+var STORAGE_KEY     = 'escala_evangelismo_dezembro2026_v3'; // v3 = só datas do período ativo
+var SESSION_KEY     = 'escala_session_dezembro2026';
+var SHEET_CACHE_KEY = 'escala_sheet_cache_dezembro2026';
 
 function saveSchedule() {
   try {
@@ -2823,7 +2821,7 @@ function openCreateDateModal() {
   var dateInp = document.getElementById('create-date-input');
   var horaInp = document.getElementById('create-date-hora');
   if (!dateInp) return;
-  if (!dateInp.value) dateInp.value = '2026-11-04';
+  if (!dateInp.value) dateInp.value = '2026-12-09';
   if (horaInp && !horaInp.value) horaInp.value = '18h às 19h30';
   updateCreateDatePreview();
   dateInp.onchange = updateCreateDatePreview;
